@@ -1,0 +1,73 @@
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-input {
+  align-self: center;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  display: flex;
+  gap: 10px;
+}
+
+.task {
+  cursor: pointer;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 50%;
+  margin: 5px 0;
+}
+
+.task:hover {
+  background-color: #f0f0f0;
+}
+
+.tasks-board {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 20px;
+}
+
+.title {
+  margin-top: 0px;
+  margin-bottom: 20px;
+}
+
+.single-task {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.single-task-props {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.single-task-btns {
+  display: flex;
+  gap: 10px;
+}
+
+.single-task-btns button {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.single-task-btns button:hover {
+  background-color: #f0f0f0;
+}
